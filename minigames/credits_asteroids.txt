@@ -1,0 +1,2 @@
+Asteroids rock sprite made by badmug, obtained from OpenGameArt https://opengameart.org/content/asteroid-spritesheet
+Asteroids small UFO sprite made by BenjaTheMaker, obtained from OpenGameArt https://opengameart.org/content/ufos
